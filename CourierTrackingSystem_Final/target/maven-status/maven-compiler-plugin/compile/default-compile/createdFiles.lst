@@ -1,0 +1,16 @@
+com\courier\model\Courier.class
+com\courier\web\RegisterServlet.class
+com\courier\service\CourierServiceImpl.class
+com\courier\web\LoginServlet.class
+com\courier\db\DatabaseInitializer.class
+com\courier\db\DBConnection.class
+com\courier\db\PasswordUtil.class
+com\courier\web\LogoutServlet.class
+com\courier\service\CourierOperations.class
+com\courier\web\CourierServlet.class
+com\courier\service\AuthServiceImpl.class
+com\courier\main\Main.class
+com\courier\model\User.class
+com\courier\service\AuthOperations.class
+com\courier\exception\InvalidInputException.class
+com\courier\web\DashboardServlet.class
